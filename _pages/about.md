@@ -21,9 +21,12 @@ My research interests lie at the intersection of quantum computing and artificia
 
 
 # 🔥 News
+- *2026.08*: &nbsp; 🎉 One papers was accepted by [MobiCom 2026 WiP](https://www.sigmobile.org/mobicom/2026/).
 - *2026.08*: &nbsp; 🎉 One papers was accepted by [EMNLP 2026](https://2026.emnlp.org/).
-- *2026.07*: &nbsp; 🎉 Two papers was accepted by [KDD 2026](https://kdd2026.kdd.org/).
 - *2026.07*: &nbsp; 🎉 One papers was accepted by [RTSS 2026](https://2026.rtss.org/).
+- *2026.07*: &nbsp; 🎉 Two papers was accepted by [TCAD 2026](https://ieee-ceda.org/publications/tcad).
+- *2026.07*: &nbsp; 🎉 One papers was accepted by [SC 2026](https://sc26.supercomputing.org/).
+- *2026.07*: &nbsp; 🎉 Two papers was accepted by [KDD 2026](https://kdd2026.kdd.org/).
 - *2026.07*: &nbsp; 🎉 One paper was accepted by [MM 2026](https://2026.acmmm.org/).
 - *2026.06*: &nbsp; 🎉 One paper was accepted by [TIFS 2026](https://signalprocessingsociety.org/publications-resources/ieee-transactions-information-forensics-and-security).
 
@@ -34,8 +37,6 @@ My research interests lie at the intersection of quantum computing and artificia
 
 ## 📝 Selected Publications 
 
-
-- ``ACM MM 2026`` [Quantum-Classical Hybrid Route Planning for Multi-Goal Embodied Navigation](), **Tingting Li**, Jiongchi Yu, Zhikang Fan, Junqing Wang, Yao Zhai, Shenglong Zhang, Yu Peng, Yuhan Chen, Junyu Chen, Fanqi Kong, Zhaoxuan Li, Xiaofei Yue, Ziming Zhao, Jianwei Yin. **ACM Multimedia (ACM MM), 2026**. [CCF A]
 
 - ``MobiCom 2026`` [QAS-ISAC: Quantum-Assisted Secure ISAC with Encrypted Inference](), Ziming Zhao, **Tingting Li**, Zhaoxuan Li, Xiaofei Yue, Jianwei Yin. **The 32nd Annual International Conference on Mobile Computing and Networking (MobiCom) WiP, 2026**. 
 
@@ -53,6 +54,7 @@ My research interests lie at the intersection of quantum computing and artificia
 
 - ``SIGKDD 2026`` [SQChip-EM: A Qiskit-Metal-Based Layout-to-EM Simulation Dataset for Superconducting Quantum Chips](https://dl.acm.org/doi/abs/10.1145/3770855.3817558), Yu Peng, Junyu Chen, Yuhan Chen, Shenglong Zhang, Xingdong Li, **Tingting Li**, Ziming Zhao, Jianwei Yin. **The 2026 ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD), 2026**. [CCF A]
 
+- ``ACM MM 2026`` [Quantum-Classical Hybrid Route Planning for Multi-Goal Embodied Navigation](), **Tingting Li**, Jiongchi Yu, Zhikang Fan, Junqing Wang, Yao Zhai, Shenglong Zhang, Yu Peng, Yuhan Chen, Junyu Chen, Fanqi Kong, Zhaoxuan Li, Xiaofei Yue, Ziming Zhao, Jianwei Yin. **ACM Multimedia (ACM MM), 2026**. [CCF A]
 
 - ``TIFS 2026`` [Assessing and Improving DNN Robustness against Adversarial Examples from the Perspective of Fully Connected Layers](https://ieeexplore.ieee.org/document/11456181/), Ziming Zhao, Zhaoxuan Li, **Tingting Li,** Fan Zhang. **IEEE Transactions on Information Forensics and Security (TIFS), 2026**. [CCF A]
 
