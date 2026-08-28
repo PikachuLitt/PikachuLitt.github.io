@@ -20,10 +20,12 @@ My research interests lie at the intersection of quantum computing and artificia
 *<span style="color:red">**Openings:** I am actively recruiting Ph.D. students, Master's students and research interns. My group focuses on Quantum AI, AI for Quantum, quantum software and systems, and interdisciplinary quantum applications. Students with backgrounds in computer science, AI, physics, or related fields who are interested in quantum computing and artificial intelligence are welcome to join us. Please feel free to contact me. </span>*
 
 
-<!-- # 🔥 News
-- *2026.05*: &nbsp; 🎉 One paper was accepted by [CCS 2026](https://www.sigsac.org/ccs/CCS2026/).
-- *2026.05*: &nbsp; 🎉 Two papers was accepted by [KDD 2026](https://kdd2026.kdd.org/).
-- *2026.05*: &nbsp; 🎉 One paper was accepted by [TIFS 2026](https://signalprocessingsociety.org/publications-resources/ieee-transactions-information-forensics-and-security). -->
+# 🔥 News
+- *2026.08*: &nbsp; 🎉 One papers was accepted by [EMNLP 2026](https://2026.emnlp.org/).
+- *2026.07*: &nbsp; 🎉 Two papers was accepted by [KDD 2026](https://kdd2026.kdd.org/).
+- *2026.07*: &nbsp; 🎉 One papers was accepted by [RTSS 2026](https://2026.rtss.org/).
+- *2026.07*: &nbsp; 🎉 One paper was accepted by [MM 2026](https://2026.acmmm.org/).
+- *2026.06*: &nbsp; 🎉 One paper was accepted by [TIFS 2026](https://signalprocessingsociety.org/publications-resources/ieee-transactions-information-forensics-and-security).
 
 <!-- # 📝 Conference Publications  -->
 <!-- # 📝 Journal Publications  -->
@@ -31,7 +33,31 @@ My research interests lie at the intersection of quantum computing and artificia
 <span class='anchor' id='publications'></span>
 
 ## 📝 Selected Publications 
+
+
+- ``ACM MM 2026`` [Quantum-Classical Hybrid Route Planning for Multi-Goal Embodied Navigation](), **Tingting Li**, Jiongchi Yu, Zhikang Fan, Junqing Wang, Yao Zhai, Shenglong Zhang, Yu Peng, Yuhan Chen, Junyu Chen, Fanqi Kong, Zhaoxuan Li, Xiaofei Yue, Ziming Zhao, Jianwei Yin. **ACM Multimedia (ACM MM), 2026**. [CCF A]
+
+- ``MobiCom 2026`` [QAS-ISAC: Quantum-Assisted Secure ISAC with Encrypted Inference](), Ziming Zhao, **Tingting Li**, Zhaoxuan Li, Xiaofei Yue, Jianwei Yin. **The 32nd Annual International Conference on Mobile Computing and Networking (MobiCom) WiP, 2026**. 
+
+- ``EMNLP 2026`` [Semantic Retrieval Speculative Decoding with Intermediate Representations](), Fangming Zhao , Xiaofei Yue, Fulun Ye, Yu Peng, Ziming Zhao, Lewei Jin, Wei Wu, Tianxiang Chen, **Tingting Li**, Jianwei Yin. **The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP) Findings, 2026**. [CCF B]
+
+- ``RTSS 2026`` [RT-PreQEC: Certified Selective Decoding with Pauli-Frame-Lag-Aware Scheduling for Real-Time Quantum Error Correction.](), Yu Peng, Junyu Chen, Fanqi Kong, Ke Shi, Fulun Ye, Fangming Zhao, **Tingting Li**, Xiaofei Yue, Zhaoxuan Li, Ziming Zhao. **47th IEEE Symposium on Real-Time Systems (RTSS), 2026**. [CCF A]
+
+- ``TCAD 2026`` [PivotOT: Resource-Constrained Cross-Layer Security Event Alignment for Edge and Embedded Systems](), Fanqi Kong, Zhipeng Liu, Ziming Zhao, Junyu Chen, Zhaoxuan Li, **Tingting Li**, Meng Wang, Dujuan Gu, Yu Li, Qiang Xu. **IEEE Transactions on Computer-Aided Design of Integrated Circuits & Systems (TCAD), 2026**. [CCF A]
+
+- ``TCAD 2026`` [TopoCache: Data-Centric Fast Recovery and Reconfiguration for Distributed LLM Training](), Xiaofei Yue, Ziming Zhao, **Tingting Li**, Zhaoxuan Li, Jianwei Yin. **IEEE Transactions on Computer-Aided Design of Integrated Circuits & Systems (TCAD), 2026**. [CCF A]
+
 - ``SC 2026`` [End-to-End Modeling and Trace-Driven Replay for Hybrid Quantum-Classical Supercomputing](), Ziming Zhao, **Tingting Li**, Zhaoxuan Li, Xiaofei Yue, Jiongchi Yu, Jianwei Yin, **International Conference for High Performance Computing, Networking, Storage and Analysis (SC), 2026**. [CCF A]
+
+- ``SIGKDD 2026`` [Towards Quantum Program Bug Datasets and Benchmarking](), **Tingting Li***, Jiongchi Yu*, Zhikang Fan, Junqing Wang, Yao Zhai, Shenglong Zhang, Yu Peng, Yuhan Chen, Junyu Chen, Fanqi Kong, Zhaoxuan Li, Xiaofei Yue, Ziming Zhao, Jianwei Yin. **The 2026 ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD), 2026**. [CCF A]
+
+- ``SIGKDD 2026`` [SQChip-EM: A Qiskit-Metal-Based Layout-to-EM Simulation Dataset for Superconducting Quantum Chips](https://dl.acm.org/doi/abs/10.1145/3770855.3817558), Yu Peng, Junyu Chen, Yuhan Chen, Shenglong Zhang, Xingdong Li, **Tingting Li**, Ziming Zhao, Jianwei Yin. **The 2026 ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD), 2026**. [CCF A]
+
+
+- ``TIFS 2026`` [Assessing and Improving DNN Robustness against Adversarial Examples from the Perspective of Fully Connected Layers](https://ieeexplore.ieee.org/document/11456181/), Ziming Zhao, Zhaoxuan Li, **Tingting Li,** Fan Zhang. **IEEE Transactions on Information Forensics and Security (TIFS), 2026**. [CCF A]
+
+- ``ICDCS 2026`` [QCLink: Offloading Hybrid Quantum-Classical Computation to SmartNICs via RDMA](https://www.semanticscholar.org/paper/QCLink%3A-Offloading-Hybrid-Quantum-Classical-to-via-Li-Lu/84ba0dbbd2cb59e67095818544b71713ade86984), Xingdong Li, Yongzhuo Lu, Zhipeng Liu, Xiaofei Yue, Junyu Chen, Yu Peng, **Tingting Li**, Zhaoxuan Li, Ziming Zhao, Jianwei Yin. **46th IEEE International Conference on Distributed Computing Systems (ICDCS), 2026**. [CCF B]
+
 
 - ``ACL 2026`` [Explainable Quantum Program Repair with Verifiable Proof Traces](), **Tingting Li**, Ziming Zhao, Zhaoxuan Li, Jiongchi Yu, Xiaofei Yue, Jianwei Yin, **The Association for Computational Linguistics (ACL), 2026**.
 
@@ -42,6 +68,8 @@ My research interests lie at the intersection of quantum computing and artificia
 - ``ASE 2025`` [AutoFid: Adaptive and Noise-Aware Fidelity Measurement for Quantum Programs via Circuit Graph Analysis](), **Tingting Li**, Ziming Zhao, Jianwei Yin, **IEEE/ACM International Conference on Automated Software Engineering (ASE), 2025**. [CCF A]
 
 - ``TIFS 2025`` [Task-Driven Device Fingerprinting for Quantum Cloud Platforms via Modeling QNN Outcomes under Noise](), **Tingting Li**, Ziming Zhao, Jianwei Yin, **IEEE Transactions on Information Forensics and Security (TIFS), 2025**. [CCF A]
+
+- ``SIGKDD 2026`` [QuaMap: A Multi-Backend Benchmark Dataset for Quantum Circuit Mapping and Learning-Based Compiler Evaluation](), Ziming Zhao, Tingting Li, Jianwei Yin. **The 2026 ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD), 2026**. [CCF A] **Best Paper Honorable Mention**
 
 - ``IJCAI 2025`` [Empowering Quantum Serverless Circuit Deployment Optimization via Graph Contrastive Learning and Learning-to-Rank Co-designed Approaches](), **Tingting Li**, Ziming Zhao, Jianwei Yin, **International Joint Conference on Artificial Intelligence (IJCAI), 2025**. [CCF A]
 
