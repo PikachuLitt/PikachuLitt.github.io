@@ -21,12 +21,13 @@ My research interests lie at the intersection of quantum computing and artificia
 
 
 # 🔥 News
+- *2026.09*: &nbsp; 🎉 Four papers were accepted by [NeurIPS 2026](https://neurips.cc/).
 - *2026.08*: &nbsp; 🎉 One papers was accepted by [MobiCom 2026 WiP](https://www.sigmobile.org/mobicom/2026/).
 - *2026.08*: &nbsp; 🎉 One papers was accepted by [EMNLP 2026](https://2026.emnlp.org/).
 - *2026.07*: &nbsp; 🎉 One papers was accepted by [RTSS 2026](https://2026.rtss.org/).
-- *2026.07*: &nbsp; 🎉 Two papers was accepted by [TCAD 2026](https://ieee-ceda.org/publications/tcad).
+- *2026.07*: &nbsp; 🎉 Two papers were accepted by [TCAD 2026](https://ieee-ceda.org/publications/tcad).
 - *2026.07*: &nbsp; 🎉 One papers was accepted by [SC 2026](https://sc26.supercomputing.org/).
-- *2026.07*: &nbsp; 🎉 Two papers was accepted by [KDD 2026](https://kdd2026.kdd.org/).
+- *2026.07*: &nbsp; 🎉 Two papers were accepted by [KDD 2026](https://kdd2026.kdd.org/).
 - *2026.07*: &nbsp; 🎉 One paper was accepted by [MM 2026](https://2026.acmmm.org/).
 - *2026.06*: &nbsp; 🎉 One paper was accepted by [TIFS 2026](https://signalprocessingsociety.org/publications-resources/ieee-transactions-information-forensics-and-security).
 
@@ -36,7 +37,13 @@ My research interests lie at the intersection of quantum computing and artificia
 <span class='anchor' id='publications'></span>
 
 ## 📝 Selected Publications 
+- ``NeurIPS 2026`` [SpectralKV: Redundancy-Aware KV Cache Compression via Spectral Coreset Selection](), Fangming Zhao, Fulun Ye, Xiaofei Yue, Ziming Zhao, Yu Peng, Junyu Chen, **Tingting Li**. **The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026**. 
 
+- ``NeurIPS 2026`` [Q-CoMove: Differentiable Quantum Circuit Priors for Coordinated Motion in Multi-Component Embodied Systems](), Ke Shi, Fanqi Kong, Yuchen Wang, Zhipeng Liu, **Tingting Li**, Ziming Zhao. **The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026**. 
+
+- ``NeurIPS 2026`` [Q-Residual Physics: Hamiltonian-Structured Quantum Residual Learning for Embodied Dynamics](), Fanqi Kong, Ke Shi, Yuchen Wang, Zhipeng Liu, Xiaofei Yue, Zhaoxuan Li, **Tingting Li**, Ziming Zhao. **The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026**. 
+
+- ``NeurIPS 2026`` [Dispatchable Coordination Envelopes for Embodied Collaboration Under Sequential Uncertainty](), Yuchen Wang, Fanqi Kong, Ke Shi, Zhipeng Liu, Xiaofei Yue, Zhaoxuan Li, **Tingting Li**, Ziming Zhao. **The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026**. 
 
 - ``MobiCom 2026`` [QAS-ISAC: Quantum-Assisted Secure ISAC with Encrypted Inference](), Ziming Zhao, **Tingting Li**, Zhaoxuan Li, Xiaofei Yue, Jianwei Yin. **The 32nd Annual International Conference on Mobile Computing and Networking (MobiCom) WiP, 2026**. 
 
