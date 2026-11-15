@@ -17,7 +17,7 @@ I am a ZJU100 Young Professor in the College of Software Technology at Zhejiang 
 
 My research interests lie at the intersection of quantum computing and artificial intelligence, with a particular focus on **Quantum AI, quantum software and systems, quantum cloud computing, and cross-disciplinary of quantum and AI**. My goal is to develop high-performance and intelligent quantum computing software and algorithmic frameworks, enabling practical quantum computing applications in scientific computing, including life sciences, quantum & AI for science, and financial optimization. I have authored over 40 scientific publications, including 16 first- or corresponding-author papers in top-tier conferences and journals, such as Nature, Nature Physics, ISCA, ASE, KDD, INFOCOM, and TIFS.
 
-*<span style="color:red">**Openings:** I am actively recruiting Ph.D. students, Master's students and research interns. My group focuses on Quantum AI, AI for Quantum, quantum software and systems, and interdisciplinary quantum applications. Students with backgrounds in computer science, AI, physics, or related fields who are interested in quantum computing and artificial intelligence are welcome to join us. Please feel free to contact me. </span>*
+*<span style="color:red">**Openings:**  If you are interested in applying for 27 Fall Master & PhD, please contact me via e-mail. </span>* My group focuses on Quantum AI, AI for Quantum, quantum software and systems, and interdisciplinary quantum applications. Students with backgrounds in computer science, AI, physics, or related fields who are interested in quantum computing and artificial intelligence are welcome to join us. Please feel free to contact me.
 
 
 # 🔥 News
