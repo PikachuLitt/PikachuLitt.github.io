@@ -21,6 +21,9 @@ My research interests lie at the intersection of quantum computing and artificia
 
 
 # 🔥 News
+- *2026.12*: &nbsp; 🎉 One papers was accepted by [USENIX Security '27](http://usenix.org/conference/usenixsecurity27).
+- *2026.12*: &nbsp; 🎉 One papers was accepted by [ICLR 2027](https://iclr.cc/).
+- *2026.12*: &nbsp; 🎉 One papers was accepted by [NSDI '27](https://www.usenix.org/conference/nsdi27).
 - *2026.09*: &nbsp; 🎉 Four papers were accepted by [NeurIPS 2026](https://neurips.cc/).
 - *2026.08*: &nbsp; 🎉 One papers was accepted by [MobiCom 2026 WiP](https://www.sigmobile.org/mobicom/2026/).
 - *2026.08*: &nbsp; 🎉 One papers was accepted by [EMNLP 2026](https://2026.emnlp.org/).
@@ -37,6 +40,12 @@ My research interests lie at the intersection of quantum computing and artificia
 <span class='anchor' id='publications'></span>
 
 ## 📝 Selected Publications 
+- ``USENIX Security 2027`` [Exploiting Cross-Layer Mismatches to Bypass Gate-Level Defenses in Quantum Control](),  Ziming Zhao, Zhaoxuan Li, Junyu Chen, Fanqi Kong, Yu Peng, Jiongchi Yu, Xiaofei Yue,  **Tingting Li**, Jianwei Yin. **The 36th USENIX Security Symposium, 2027**. 
+
+- ``ICLR 2027`` [SuffixSpec: Hierarchical Context-Aware Memory for Training-Free Speculative Decoding](), Fangming Zhao, Xiaofei Yue, Fulun Ye, Yu Peng, Junyu Chen, **Tingting Li**, Ziming Zhao.  **The Fifteenth International Conference on Learning Representations (ICLR), 2027**. 
+
+- ``NSDI 2027`` [ETP: An Entanglement Transport Protocol for Deadline- and Reliability-Aware Quantum Networks](), Ziming Zhao, Junyu Chen, Yu Peng, Fanqi Kong, Yuhan Chen, Xiaofei Yue, Zhaoxuan Li, Jiongchi Yu, **Tingting Li**, Jianwei Yin. **The 24th USENIX Symposium on Networked Systems Design and Implementation (NSDI), 2027**. 
+
 - ``NeurIPS 2026`` [SpectralKV: Redundancy-Aware KV Cache Compression via Spectral Coreset Selection](), Fangming Zhao, Fulun Ye, Xiaofei Yue, Ziming Zhao, Yu Peng, Junyu Chen, **Tingting Li**. **The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026**. 
 
 - ``NeurIPS 2026`` [Q-CoMove: Differentiable Quantum Circuit Priors for Coordinated Motion in Multi-Component Embodied Systems](), Ke Shi, Fanqi Kong, Yuchen Wang, Zhipeng Liu, **Tingting Li**, Ziming Zhao. **The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026**. 
