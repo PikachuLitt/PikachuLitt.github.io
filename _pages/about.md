@@ -40,21 +40,21 @@ My research interests lie at the intersection of quantum computing and artificia
 <span class='anchor' id='publications'></span>
 
 ## 📝 Selected Publications 
-- ``USENIX Security 2027`` [Exploiting Cross-Layer Mismatches to Bypass Gate-Level Defenses in Quantum Control](),  Ziming Zhao, Zhaoxuan Li, Junyu Chen, Fanqi Kong, Yu Peng, Jiongchi Yu, Xiaofei Yue,  **Tingting Li**, Jianwei Yin. **The 36th USENIX Security Symposium, 2027**. 
+- ``USENIX Security 2027`` [Exploiting Cross-Layer Mismatches to Bypass Gate-Level Defenses in Quantum Control](),  Ziming Zhao, Zhaoxuan Li, Junyu Chen, Fanqi Kong, Yu Peng, Jiongchi Yu, Xiaofei Yue,  **Tingting Li**, Jianwei Yin. **The 36th USENIX Security Symposium, 2027**. [CCF A]
 
-- ``ICLR 2027`` [SuffixSpec: Hierarchical Context-Aware Memory for Training-Free Speculative Decoding](), Fangming Zhao, Xiaofei Yue, Fulun Ye, Yu Peng, Junyu Chen, **Tingting Li**, Ziming Zhao.  **The Fifteenth International Conference on Learning Representations (ICLR), 2027**. 
+- ``ICLR 2027`` [SuffixSpec: Hierarchical Context-Aware Memory for Training-Free Speculative Decoding](), Fangming Zhao, Xiaofei Yue, Fulun Ye, Yu Peng, Junyu Chen, **Tingting Li**, Ziming Zhao.  **The Fifteenth International Conference on Learning Representations (ICLR), 2027**. [CCF A]
 
-- ``NSDI 2027`` [ETP: An Entanglement Transport Protocol for Deadline- and Reliability-Aware Quantum Networks](), Ziming Zhao, Junyu Chen, Yu Peng, Fanqi Kong, Yuhan Chen, Xiaofei Yue, Zhaoxuan Li, Jiongchi Yu, **Tingting Li**, Jianwei Yin. **The 24th USENIX Symposium on Networked Systems Design and Implementation (NSDI), 2027**. 
+- ``NSDI 2027`` [ETP: An Entanglement Transport Protocol for Deadline- and Reliability-Aware Quantum Networks](), Ziming Zhao, Junyu Chen, Yu Peng, Fanqi Kong, Yuhan Chen, Xiaofei Yue, Zhaoxuan Li, Jiongchi Yu, **Tingting Li**, Jianwei Yin. **The 24th USENIX Symposium on Networked Systems Design and Implementation (NSDI), 2027**. [CCF A]
 
-- ``NeurIPS 2026`` [SpectralKV: Redundancy-Aware KV Cache Compression via Spectral Coreset Selection](), Fangming Zhao, Fulun Ye, Xiaofei Yue, Ziming Zhao, Yu Peng, Junyu Chen, **Tingting Li**. **The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026**. 
+- ``NeurIPS 2026`` [SpectralKV: Redundancy-Aware KV Cache Compression via Spectral Coreset Selection](), Fangming Zhao, Fulun Ye, Xiaofei Yue, Ziming Zhao, Yu Peng, Junyu Chen, **Tingting Li**. **The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026**. [CCF A]
 
-- ``NeurIPS 2026`` [Q-CoMove: Differentiable Quantum Circuit Priors for Coordinated Motion in Multi-Component Embodied Systems](), Ke Shi, Fanqi Kong, Yuchen Wang, Zhipeng Liu, **Tingting Li**, Ziming Zhao. **The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026**. 
+- ``NeurIPS 2026`` [Q-CoMove: Differentiable Quantum Circuit Priors for Coordinated Motion in Multi-Component Embodied Systems](), Ke Shi, Fanqi Kong, Yuchen Wang, Zhipeng Liu, **Tingting Li**, Ziming Zhao. **The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026**. [CCF A]
 
-- ``NeurIPS 2026`` [Q-Residual Physics: Hamiltonian-Structured Quantum Residual Learning for Embodied Dynamics](), Fanqi Kong, Ke Shi, Yuchen Wang, Zhipeng Liu, Xiaofei Yue, Zhaoxuan Li, **Tingting Li**, Ziming Zhao. **The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026**. 
+- ``NeurIPS 2026`` [Q-Residual Physics: Hamiltonian-Structured Quantum Residual Learning for Embodied Dynamics](), Fanqi Kong, Ke Shi, Yuchen Wang, Zhipeng Liu, Xiaofei Yue, Zhaoxuan Li, **Tingting Li**, Ziming Zhao. **The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026**. [CCF A]
 
-- ``NeurIPS 2026`` [Dispatchable Coordination Envelopes for Embodied Collaboration Under Sequential Uncertainty](), Yuchen Wang, Fanqi Kong, Ke Shi, Zhipeng Liu, Xiaofei Yue, Zhaoxuan Li, **Tingting Li**, Ziming Zhao. **The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026**. 
+- ``NeurIPS 2026`` [Dispatchable Coordination Envelopes for Embodied Collaboration Under Sequential Uncertainty](), Yuchen Wang, Fanqi Kong, Ke Shi, Zhipeng Liu, Xiaofei Yue, Zhaoxuan Li, **Tingting Li**, Ziming Zhao. **The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026**. [CCF A]
 
-- ``MobiCom 2026`` [QAS-ISAC: Quantum-Assisted Secure ISAC with Encrypted Inference](), Ziming Zhao, **Tingting Li**, Zhaoxuan Li, Xiaofei Yue, Jianwei Yin. **The 32nd Annual International Conference on Mobile Computing and Networking (MobiCom) WiP, 2026**. 
+- ``MobiCom 2026`` [QAS-ISAC: Quantum-Assisted Secure ISAC with Encrypted Inference](), Ziming Zhao, **Tingting Li**, Zhaoxuan Li, Xiaofei Yue, Jianwei Yin. **The 32nd Annual International Conference on Mobile Computing and Networking (MobiCom) WiP, 2026**. [CCF A]
 
 - ``EMNLP 2026`` [Semantic Retrieval Speculative Decoding with Intermediate Representations](), Fangming Zhao , Xiaofei Yue, Fulun Ye, Yu Peng, Ziming Zhao, Lewei Jin, Wei Wu, Tianxiang Chen, **Tingting Li**, Jianwei Yin. **The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP) Findings, 2026**. [CCF B]
 
@@ -77,7 +77,7 @@ My research interests lie at the intersection of quantum computing and artificia
 - ``ICDCS 2026`` [QCLink: Offloading Hybrid Quantum-Classical Computation to SmartNICs via RDMA](https://www.semanticscholar.org/paper/QCLink%3A-Offloading-Hybrid-Quantum-Classical-to-via-Li-Lu/84ba0dbbd2cb59e67095818544b71713ade86984), Xingdong Li, Yongzhuo Lu, Zhipeng Liu, Xiaofei Yue, Junyu Chen, Yu Peng, **Tingting Li**, Zhaoxuan Li, Ziming Zhao, Jianwei Yin. **46th IEEE International Conference on Distributed Computing Systems (ICDCS), 2026**. [CCF B]
 
 
-- ``ACL 2026`` [Explainable Quantum Program Repair with Verifiable Proof Traces](), **Tingting Li**, Ziming Zhao, Zhaoxuan Li, Jiongchi Yu, Xiaofei Yue, Jianwei Yin, **The Association for Computational Linguistics (ACL), 2026**.
+- ``ACL 2026`` [Explainable Quantum Program Repair with Verifiable Proof Traces](), **Tingting Li**, Ziming Zhao, Zhaoxuan Li, Jiongchi Yu, Xiaofei Yue, Jianwei Yin, **The Association for Computational Linguistics (ACL), 2026**. [CCF A]
 
 - ``WWW 2026`` [Fair and Carbon-Aware LLM Routing for Web Services](), **Tingting Li**, Ziming Zhao, Zhaoxuan Li, Xiaofei Yue, Jiongchi Yu, **ACM Web Conference (WWW), 2026**. [CCF A]
 
